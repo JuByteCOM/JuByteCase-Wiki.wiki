@@ -13,7 +13,7 @@ To use JuByteCasw, the following requirements must be met:
 - [Vault](https://www.spigotmc.org/resources/vault.34315/) plugin for economy support (optional)
 - [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) plugin for placeholders support (optional)
 
-###
+***
 
 ## Installation
 
