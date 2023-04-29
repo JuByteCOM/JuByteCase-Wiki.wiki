@@ -1,31 +1,38 @@
-## H2Portbale
+# Storage Setup
 
-H2Portable is a local database and does not require an extra installation like MySQL.
+The JuByteCase plugin offers support for two different database systems:
 
-```yml
-Database:
-  dialectName: 'H2Portable'
-  DatabaseName: 'ColoredPrefix'
-  Host: 'localhost' #You can ignore it
-  Port: 3306 #You can ignore it
-  User: 'root' #You can ignore it
-  Password: 'Test123' #You can ignore it
-  useSSL: false #You can ignore it
-  ```
+- **H2Portable** (built-in lightweight SQL database)
+- **MySQL/MariaDB**
 
-___
+The choice of the database system is yours to make. Here are the instructions for setting up each of the supported databases.
+
+## H2Portable
+
+If you choose to use H2Portable, you don't need to set up a separate database server. Here's how to configure the plugin:
+
+1. Open the `database.yml` file located in the plugin directory.
+2. Set the `dialectName` to `'H2Portable'`.
+3. Set the `DatabaseName` to the desired name for your database (e.g. `'JuByteCase'`).
+4. Set the `User` and `Password` to the desired values (e.g. `'root'` and `'Test123'`).
+5. Save the file.
+
+Your JuByteCase plugin is now configured to use H2Portable database.
 
 ## MySQL/MariaDB
 
-You need a MySQL connection if you want to save and activate prefixes across servers.
+If you choose to use MySQL or MariaDB, you will need to set up a separate database server. Here's how to configure the plugin:
 
-```yml
-Database:
-  dialectName: 'MySQL'
-  DatabaseName: 'ColoredPrefix'
-  Host: 'localhost'
-  Port: 3306
-  User: 'root'
-  Password: 'Test123'
-  useSSL: false
-  ```
+1. Create a new database and user in your MySQL/MariaDB server.
+2. Grant the user the necessary privileges to access the database.
+3. Open the `database.yml` file located in the plugin directory.
+4. Set the `dialectName` to `'MySQL'`.
+5. Set the `DatabaseName` to the name of the database you created in step 1.
+6. Set the `Host`, `Port`, `User`, and `Password` to the corresponding values for your database.
+7. Save the file.
+
+Your JuByteCase plugin is now configured to use MySQL/MariaDB database.
+
+---
+
+I hope this helps! Let me know if you have any further questions.
