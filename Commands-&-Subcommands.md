@@ -10,61 +10,71 @@ Sure, here is the updated Markdown:
 | /case set | Sets a certain number of cases for a player | case.setcase | `<player>`, `<case>`, `<amount>` | - |
 | /case get | Checks the amount of a certain case for a player | case.getcase | `<player>`, `<case>` | - |
 
-/case
+Sure, here is the English version:
+
+### /case
+
 Displays information about all subcommands.
 
-Permission: case.use
+**Permission:** `case.use`
 
-/case setcaseblock
+### /case setcaseblock
+
 Sets the CaseBlock at the player's position, with the chest facing the direction in which the player is looking.
 
-Permission: case.setblock
+**Permission:** `case.setblock`
 
-/case reload
+### /case reload
+
 Reloads all configs and the database.
 
-Permission: case.reload
+**Permission:** `case.reload`
 
-/case add <player> <case> <amount>
+### /case add <player> <case> <amount>
+
 Adds a certain number of cases to a player.
 
-Required arguments:
+**Required arguments:** 
+- `<player>`: The name of the player to add the cases to.
+- `<case>`: The name of the case to add.
+- `<amount>`: The number of cases to add.
 
-<player>: The name of the player to add the cases to.
-<case>: The name of the case to add.
-<amount>: The number of cases to add.
-Permission: case.addcase
+**Permission:** `case.addcase`
 
-/case remove <player> <case> <amount>
+### /case remove <player> <case> <amount>
+
 Removes a certain number of cases from a player.
 
-Required arguments:
+**Required arguments:**
+- `<player>`: The name of the player to remove the cases from.
+- `<case>`: The name of the case to remove.
+- `<amount>`: The number of cases to remove.
 
-<player>: The name of the player to remove the cases from.
-<case>: The name of the case to remove.
-<amount>: The number of cases to remove.
-Permission: case.removecase
+**Permission:** `case.removecase`
 
-/case set <player> <case> <amount>
+### /case set <player> <case> <amount>
+
 Sets a certain number of cases for a player.
 
-Required arguments:
+**Required arguments:**
+- `<player>`: The name of the player to set the cases for.
+- `<case>`: The name of the case to set.
+- `<amount>`: The number of cases to set.
 
-<player>: The name of the player to set the cases for.
-<case>: The name of the case to set.
-<amount>: The number of cases to set.
-Permission: case.setcase
+**Permission:** `case.setcase`
 
-/case get <player> <case>
+### /case get <player> <case>
+
 Checks the number of a specific case that a player has.
 
-Required arguments:
+**Required arguments:**
+- `<player>`: The name of the player to check the case for.
+- `<case>`: The name of the case to check.
 
-<player>: The name of the player to check the case for.
-<case>: The name of the case to check.
-Permission: case.getcase
+**Permission:** `case.getcase`
 
-Note:
+---
 
-Required arguments are marked with angle brackets - e.g. <required>.
-Optional arguments are marked with square brackets - e.g. [optional].
+**Note:**
+- Required arguments are marked with angle brackets - e.g. `<required>`.
+- Optional arguments are marked with square brackets - e.g. `[optional]`.
