@@ -137,8 +137,6 @@ CaseAnimation:
         - 16
 ```
 
-Here is a possible English translation for the JuByteCase Github Wiki:
-
 ## Explanation of cases.yml
 
 The `cases.yml` file is used to define the different cases that can be obtained by players when using the JuByteCase plugin. Here is an explanation of the different sections and properties of the `vote` case:
@@ -242,4 +240,59 @@ vote:
         - 'Admin'
       consolationPrizeCommands: 
         - 'case add {player} vote 5'
+```
+
+## Explanation of messages.yml
+
+`messages.yml` is a YAML file commonly used in Minecraft plugins to store messages and other language-specific text used by the plugin. Here is a brief explanation of the messages contained in the file:
+
+```yaml
+Command:
+  Case:
+    Permission: case.use
+    RemoveCaseBlockPermission: case.destroy
+    Usage: |-
+      &f==========={prefix}&f===========
+        &e/case setcaseblock
+        &e/case reload
+        &e/case add
+        &e/case remove
+        &e/case set
+        &e/case get
+      &f==========={prefix}&f===========
+    DestroyCaseBlock: '{prefix} &7You have &cdestroyed &7the &eCaseBlock&7.'
+    SetCaseBlock:
+      Permission: case.setblock
+      AlreadyExists: '{prefix} &cThere is already a &eCaseBlock &chere&7!'
+      Success: '{prefix} &aYou have &aset &7the &eCaseBlock&7.'
+    Reload:
+      Permission: case.reload
+      Success: '{prefix} &7You have &asuccessfully &7reloaded the &eConfig&7.'
+    Add:
+      Permission: case.addcase
+      Usage: '{prefix} &cUsage: &e/case add <Player> <Case> <Amount>'
+      PlayerNotFound: '{prefix} &7The player &e{player} &7could not be &cfound&7.'
+      CaseNotFound: '{prefix} &7The &eCase &7does &cnot exist&7.'
+      IsntANumber: '{prefix} &e{amount} &7is &cnot &7a &cnumber&7.'
+      Success: '{prefix} &7You have &agiven &b{amount} {caseDisplayName} &7to &e{player}&7.'
+    Remove:
+      Permission: case.removecase
+      Usage: '{prefix} &cUsage: &e/case remove <Player> <Case> <Amount>'
+      PlayerNotFound: '{prefix} &7The player &e{player} &7could not be &cfound&7.'
+      CaseNotFound: '{prefix} &7The &eCase &7does &cnot exist&7.'
+      IsntANumber: '{prefix} &e{amount} &7is &cnot &7a &cnumber&7.'
+      Success: '{prefix} &7You have &cremoved &b{amount} {caseDisplayName} &7from &e{player}&7.'
+    Set:
+      Permission: case.setcase
+      Usage: '{prefix} &cUsage: &e/case set <Player> <Case> <Amount>'
+      PlayerNotFound: '{prefix} &7The player &e{player} &7could not be &cfound&7.'
+      CaseNotFound: '{prefix} &7The &eCase &7does &cnot exist&7.'
+      IsntANumber: '{prefix} &e{amount} &7is &cnot &7a &cnumber&7.'
+      Success: '{prefix} &7You have &aset &b{amount} {caseDisplayName} &7for &e{player}&7.'
+    Get:
+      Permission: case.getcase
+      Usage: '{prefix} &cUsage: &e/case get <Player> <Case>'
+      PlayerNotFound: '{prefix} &7The player &e{player} &7could not be &cfound&7.'
+      CaseNotFound: '{prefix} &7The &eCase &7does &cnot exist&7.'
+      PlayerCaseAmount: '{prefix} &7The player &e{player} &7has &b{amount} {caseDisplayName} &7cases.&7.'
 ```
