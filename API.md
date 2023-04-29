@@ -60,3 +60,57 @@ With these interfaces, you can interact with the case opening system and access 
 ```
 
 Note that to use the API, you need to have JuByteCase plugin installed on your server, since the API interacts with the plugin's database.
+
+To use the JuByteCaseAPI in your plugin, you need to first import the necessary classes:
+
+```java
+import com.jubyte.caseopening.api.CaseAPI;
+import com.jubyte.caseopening.api.log.CaseLogAPI;
+import com.jubyte.caseopening.api.player.CasePlayerAPI;
+
+import java.util.UUID;
+```
+
+Then, you can get an instance of the `CaseAPI` interface, which is the entry point to the API:
+
+```java
+CaseAPI caseAPI = CaseAPI.getInstance();
+```
+
+From there, you can use the `getCasePlayerApi()` and `getCaseLogApi()` methods to get instances of the `CasePlayerAPI` and `CaseLogAPI` interfaces, respectively:
+
+```java
+CasePlayerAPI casePlayerAPI = caseAPI.getCasePlayerApi();
+CaseLogAPI caseLogAPI = caseAPI.getCaseLogApi();
+```
+
+To interact with player cases, you can use methods such as `getCaseAmount()`, `setCaseAmount()`, `addCaseAmount()`, and `removeCaseAmount()` from the `CasePlayerAPI` interface:
+
+```java
+UUID playerUUID = UUID.randomUUID();
+String caseName = "my_case";
+
+// Get the amount of cases the player has for a specific case
+int amount = casePlayerAPI.getCaseAmount(playerUUID, caseName);
+
+// Set the amount of cases the player has for a specific case
+casePlayerAPI.setCaseAmount(playerUUID, 10, caseName);
+
+// Add cases to the player's inventory for a specific case
+casePlayerAPI.addCaseAmount(playerUUID, 5, caseName);
+
+// Remove cases from the player's inventory for a specific case
+casePlayerAPI.removeCaseAmount(playerUUID, 3, caseName);
+```
+
+To interact with case opening logs, you can use methods such as `getCaseLog()` from the `CaseLogAPI` interface:
+
+```java
+// Get the case log for a specific player
+caseLogAPI.getCaseLog(playerUUID);
+
+// Get the case log for a specific player and case name
+caseLogAPI.getCaseLog(playerUUID, caseName);
+```
+
+These methods allow you to interact with the JuByteCaseAPI and manage player cases and logs within your plugin.
