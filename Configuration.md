@@ -157,15 +157,15 @@ The `cases.yml` file is used to define the different cases that can be obtained 
   - `itemLore`: A list of strings that will be used to display additional information about the item to players.
   - `commands`: A list of commands that will be executed when the item is obtained.
   - `enchantments`: A list of enchantments that will be applied to the item.
-  - `giveAsItem`: A boolean value indicating whether the item should be given as a physical item or added directly to the player's inventory.
+  - `giveAsItem`: A boolean value that indicates whether the item should be added to the player's inventory given as a physical item.
   - `amount`: The amount of the item that will be obtained.
   - `glow`: A boolean value indicating whether the item should have a glowing effect.
   - `announce`: A boolean value indicating whether the server should broadcast a message when the item is obtained.
   - `chance`: The chance (in percent) of obtaining this item when opening the case.
   - `checkHasAlreadyPermissions`: A boolean value indicating whether the plugin should check if the player has already obtained this item before.
-  - `checkPermissions`: A list of permissions that the player must have in order to obtain this item.
-  - `checkHasAlreadyRanks`: A boolean value indicating whether the plugin should check if the player has already obtained an item with the same name before.
-  - `checkRanks`: A list of ranks that the player must have in order to obtain this item.
+  - `checkPermissions`: A list of permissions that checks if the player has that permission. If he does, he will be compensated.
+  - `checkHasAlreadyRanks`: A boolean value indicating whether the plugin should check if the player has already obtained an rank with the same name before.
+  - `checkRanks`: A list of things that checks if the player is in this group. If he is, he will be compensated.
   - `consolationPrizeCommands`: A list of commands that will be executed if the player doesn't obtain this item.
 
 Here is an example configuration for `cases.yml`:
@@ -222,17 +222,24 @@ vote:
       material: DIAMOND_SWORD
       headValue: none
       displayName: '&7Test'
-      itemLore: []
-      commands: []
-      enchantments: []
+      itemLore:  
+        - 'Test Lore'
+        - '&5Second line'
+      commands: 
+        - say hello 
+      enchantments: 
+        - 'mending:1'
       giveAsItem: true
       amount: 1
       glow: false
       announce: false
       chance: 2
       checkHasAlreadyPermissions: false
-      checkPermissions: [ ]
+      checkPermissions: 
+        - 'case.use'
       checkHasAlreadyRanks: false
-      checkRanks: [ ]
-      consolationPrizeCommands: []
+      checkRanks: 
+        - 'Admin'
+      consolationPrizeCommands: 
+        - 'case add {player} vote 5'
 ```
