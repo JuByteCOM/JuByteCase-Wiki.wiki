@@ -10,11 +10,15 @@ Sure, here is the updated Markdown:
 | /case set | Sets a certain number of cases for a player | case.setcase | `<player>`, `<case>`, `<amount>` | - |
 | /case get | Checks the amount of a certain case for a player | case.getcase | `<player>`, `<case>` | - |
 
+***
+
 ### `/case`
 
 Displays information about all subcommands.
 
 **Permission:** `case.use`
+
+***
 
 ### `/case setcaseblock`
 
@@ -22,11 +26,15 @@ Sets the CaseBlock at the player's position, with the chest facing the direction
 
 **Permission:** `case.setblock`
 
+***
+
 ### `/case reload`
 
 Reloads all configs and the database.
 
 **Permission:** `case.reload`
+
+***
 
 ### `/case add <player> <case> <amount>`
 
@@ -39,6 +47,8 @@ Adds a certain number of cases to a player.
 
 **Permission:** `case.addcase`
 
+***
+
 ### `/case remove <player> <case> <amount>`
 
 Removes a certain number of cases from a player.
@@ -49,6 +59,8 @@ Removes a certain number of cases from a player.
 - `<amount>`: The number of cases to remove.
 
 **Permission:** `case.removecase`
+
+***
 
 ### `/case set <player> <case> <amount>`
 
@@ -61,6 +73,8 @@ Sets a certain number of cases for a player.
 
 **Permission:** `case.setcase`
 
+***
+
 ### `/case get <player> <case>`
 
 Checks the number of a specific case that a player has.
@@ -71,7 +85,7 @@ Checks the number of a specific case that a player has.
 
 **Permission:** `case.getcase`
 
----
+***
 
 **Note:**
 - Required arguments are marked with angle brackets - e.g. `<required>`.
