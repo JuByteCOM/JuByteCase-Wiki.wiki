@@ -13,3 +13,4 @@
   * [Installation](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Installation#installation)
 * [Storage](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Storage)
 * [Configuration](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Configuration)
+  * [Inventory config](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Configuration#setting-up-the-inventoryyml-file)
