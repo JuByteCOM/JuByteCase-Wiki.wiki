@@ -12,3 +12,5 @@
     * [`/case remove`](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Commands-&-Subcommands#case-remove-player-case-amount)
     * [`/case set`](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Commands-&-Subcommands#case-set-player-case-amount)
     * [`/case get`](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Commands-&-Subcommands#case-get-player-case)
+
+### **Setup**
