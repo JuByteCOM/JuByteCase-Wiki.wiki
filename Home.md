@@ -10,16 +10,13 @@ Whether you're running a small server or a large network, JuByteCase is the perf
 
 ## Features
 
-+ Server versions from 1.13 are supported
-+ All messages and settings can be changed
-+ Caching of data from the database
-+ HexColor Support
-+ Gradient Support
-+ Tablist system
-+ Chat system
-+ Supports Java versions from Java 8
-+ MySQL and H2Portable support
-+ Vault and PlaceholderAPI integration
+Customizable CaseOpening plugin
+API Integration for easy usage
+Add unlimited number of custom cases
+Custom Enchantment Support
+Supports Minecraft versions 1.13+
+MySQL/MariaDB and H2Portable Support
+Vault and PlaceholderAPI Support
 
 ## Support
 
