@@ -5,6 +5,7 @@
 
 ### **Plugin Usage**
 * [Commands](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Commands-&-Subcommands)
+* [Cases](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Cases)
 
 ### **Setup**
 * [Installation](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Installation)
