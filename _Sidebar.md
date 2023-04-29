@@ -14,3 +14,7 @@
 * [Storage](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Storage)
 * [Configuration](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Configuration)
   * [Inventory config](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Configuration#setting-up-the-inventoryyml-file)
+  * [Case config](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Configuration#setting-up-the-inventoryyml-file)
+  * [Messages config](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Configuration#setting-up-the-inventoryyml-file)
+  * [Commands config](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Configuration#setting-up-the-inventoryyml-file)
+  * [Default config](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Configuration#setting-up-the-inventoryyml-file)
