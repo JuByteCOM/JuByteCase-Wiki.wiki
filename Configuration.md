@@ -319,7 +319,7 @@ This configuration file is used by the plugin to register and configure the `Cas
 ## Explanation of config.yml
 Here is the `config.yml` file in English along with its explanation for the JuByteCase GitHub Wiki:
 
-```
+```yaml
 # Whether to log the cases given and taken in the console
 CaseLog: true
 
