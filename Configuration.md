@@ -297,7 +297,7 @@ Command:
       PlayerCaseAmount: '{prefix} &7The player &e{player} &7has &b{amount} {caseDisplayName} &7cases.&7.'
 ```
 
-##Explanation of commands.yml
+## Explanation of commands.yml
 ```yaml
 Commands:
   Case:
