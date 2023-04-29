@@ -33,5 +33,3 @@ If you choose to use MySQL or MariaDB, you will need to set up a separate databa
 Your JuByteCase plugin is now configured to use MySQL/MariaDB database.
 
 ---
-
-I hope this helps! Let me know if you have any further questions.
