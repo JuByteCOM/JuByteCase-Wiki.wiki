@@ -136,3 +136,34 @@ CaseAnimation:
         - 15
         - 16
 ```
+
+Here is a possible English translation for the JuByteCase Github Wiki:
+
+## Explanation of cases.yml
+
+The `cases.yml` file is used to define the different cases that can be obtained by players when using the JuByteCase plugin. Here is an explanation of the different sections and properties of the `vote` case:
+
+- `visible`: A boolean value indicating whether this case should be visible to players or not.
+- `material`: The material of the block that will be used to represent this case in the player's inventory.
+- `headValue`: The value of the player's head that will be displayed as the block texture. In this case, it is set to `none`.
+- `displayName`: The name of the case that will be displayed to players.
+- `slot`: The inventory slot where this case will be placed.
+- `lore`: A list of strings that will be used to display additional information about the case in the player's inventory. In this case, it displays the number of cases the player has and instructions on how to open and view them.
+- `caseItems`: A map of the different items that can be obtained when opening this case, along with their properties.
+  - `'1'`, `'2'`, `'3'`: The keys of each item. These can be any unique string.
+  - `material`: The material of the item that will be obtained when opening the case.
+  - `headValue`: The value of the player's head that will be displayed as the item texture. In this case, it is set to `none`.
+  - `displayName`: The name of the item that will be displayed to players.
+  - `itemLore`: A list of strings that will be used to display additional information about the item to players.
+  - `commands`: A list of commands that will be executed when the item is obtained.
+  - `enchantments`: A list of enchantments that will be applied to the item.
+  - `giveAsItem`: A boolean value indicating whether the item should be given as a physical item or added directly to the player's inventory.
+  - `amount`: The amount of the item that will be obtained.
+  - `glow`: A boolean value indicating whether the item should have a glowing effect.
+  - `announce`: A boolean value indicating whether the server should broadcast a message when the item is obtained.
+  - `chance`: The chance (in percent) of obtaining this item when opening the case.
+  - `checkHasAlreadyPermissions`: A boolean value indicating whether the plugin should check if the player has already obtained this item before.
+  - `checkPermissions`: A list of permissions that the player must have in order to obtain this item.
+  - `checkHasAlreadyRanks`: A boolean value indicating whether the plugin should check if the player has already obtained an item with the same name before.
+  - `checkRanks`: A list of ranks that the player must have in order to obtain this item.
+  - `consolationPrizeCommands`: A list of commands that will be executed if the player doesn't obtain this item.
