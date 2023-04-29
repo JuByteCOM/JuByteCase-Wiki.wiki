@@ -10,13 +10,13 @@ Whether you're running a small server or a large network, JuByteCase is the perf
 
 ## Features
 
-Customizable CaseOpening plugin
-API Integration for easy usage
-Add unlimited number of custom cases
-Custom Enchantment Support
-Supports Minecraft versions 1.13+
-MySQL/MariaDB and H2Portable Support
-Vault and PlaceholderAPI Support
+- Customizable CaseOpening plugin
+- API Integration for easy usage
+- Add unlimited number of custom cases
+- Custom Enchantment Support
+- Supports Minecraft versions 1.13+
+- MySQL/MariaDB and H2Portable Support
+- Vault and PlaceholderAPI Support
 
 ## Support
 
