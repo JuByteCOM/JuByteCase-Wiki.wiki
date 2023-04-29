@@ -315,3 +315,45 @@ This is a YAML configuration file for the JuByteCase plugin. It defines the `Cas
 - **Active:** A boolean value indicating whether the `Case` command is active or not, which is set to `true`. 
 
 This configuration file is used by the plugin to register and configure the `Case` command. It can be edited to modify the properties of the command or to add new commands to the plugin.
+
+## Explanation of config.yml
+Here is the `config.yml` file in English along with its explanation for the JuByteCase GitHub Wiki:
+
+```
+# Whether to log the cases given and taken in the console
+CaseLog: true
+
+# The material of the cases
+CaseMaterial: CHEST
+
+# The opening speed of the case animation
+ChestSpeed: 0.4
+
+# The duration of the case animation in seconds
+ChestGeneralTime: 10
+
+# The maximum number of items in a case
+MaxItems: 30
+
+# The minimum number of items in a case
+MinItems: 2
+
+# The sound played when opening a case
+ChestSound1: ENTITY_ENDER_DRAGON_FLAP
+
+# The sound played when closing a case
+ChestSound2: UI_BUTTON_CLICK
+
+# The sound played when winning an item from a case
+WinSound: ENTITY_PLAYER_LEVELUP
+```
+
+- `CaseLog`: A boolean value indicating whether to log the cases given and taken in the console.
+- `CaseMaterial`: The material of the cases. In this case, it is set to `CHEST`.
+- `ChestSpeed`: The opening speed of the case animation in seconds.
+- `ChestGeneralTime`: The duration of the case animation in seconds.
+- `MaxItems`: The maximum number of items in a case.
+- `MinItems`: The minimum number of items in a case.
+- `ChestSound1`: The sound played when opening a case. In this case, it is set to `ENTITY_ENDER_DRAGON_FLAP`.
+- `ChestSound2`: The sound played when closing a case. In this case, it is set to `UI_BUTTON_CLICK`.
+- `WinSound`: The sound played when winning an item from a case. In this case, it is set to `ENTITY_PLAYER_LEVELUP`.
