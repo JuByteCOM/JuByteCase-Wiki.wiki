@@ -84,6 +84,8 @@ CasePlayerAPI casePlayerAPI = caseAPI.getCasePlayerApi();
 CaseLogAPI caseLogAPI = caseAPI.getCaseLogApi();
 ```
 
+# Usage JuByteCaseAPI
+
 To interact with player cases, you can use methods such as `getCaseAmount()`, `setCaseAmount()`, `addCaseAmount()`, and `removeCaseAmount()` from the `CasePlayerAPI` interface:
 
 ```java
