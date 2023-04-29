@@ -4,5 +4,5 @@
 * [Support](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki#support)
 
 ### **Plugin Usage**
-* [Commands](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Commands)
-  * [`/case`](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Commands#case)
+* [Commands](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Commands_&_Subcommands)
+  * [`/case`](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Commands_&_Subcommands#case)
