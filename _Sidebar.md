@@ -23,3 +23,6 @@
   * [Default config](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Configuration#explanation-of-configyml)
 
 ### **API** 
+* [Installation](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/API#installation)
+* [Register](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/API#register)
+* [Usage](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/API#usage)
