@@ -1,0 +1,3 @@
+## Compatibility
+
+JuByteCase Plugin is compatible with Minecraft versions 1.13 and higher. The plugin also supports MySQL/MariaDB and H2Portable databases, as well as Vault and PlaceholderAPI for easy integration with other plugins. Please note that some features of the plugin may not work properly with outdated versions of Minecraft or incompatible database systems. We recommend using the latest version of Minecraft and supported database systems for the best experience with JuByteCase Plugin.
