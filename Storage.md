@@ -14,8 +14,7 @@ If you choose to use H2Portable, you don't need to set up a separate database se
 1. Open the `database.yml` file located in the plugin directory.
 2. Set the `dialectName` to `'H2Portable'`.
 3. Set the `DatabaseName` to the desired name for your database (e.g. `'JuByteCase'`).
-4. Set the `User` and `Password` to the desired values (e.g. `'root'` and `'Test123'`).
-5. Save the file.
+4. Save the file.
 
 Your JuByteCase plugin is now configured to use H2Portable database.
 
