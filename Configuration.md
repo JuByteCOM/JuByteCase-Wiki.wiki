@@ -296,3 +296,22 @@ Command:
       CaseNotFound: '{prefix} &7The &eCase &7does &cnot exist&7.'
       PlayerCaseAmount: '{prefix} &7The player &e{player} &7has &b{amount} {caseDisplayName} &7cases.&7.'
 ```
+
+Explanation of commands.yml
+```yaml
+Commands:
+  Case:
+    Name: 'Case'
+    Description: 'Case management'
+    Aliases: ['opening']
+    Active: true
+```
+
+This is a YAML configuration file for the JuByteCase plugin. It defines the `Case` command with the following properties:
+
+- **Name:** The name of the command is `Case`.
+- **Description:** A brief description of what the `Case` command does, which is "Case management".
+- **Aliases:** An array of alternate names that can be used to execute the `Case` command, which is set to `['opening']`.
+- **Active:** A boolean value indicating whether the `Case` command is active or not, which is set to `true`. 
+
+This configuration file is used by the plugin to register and configure the `Case` command. It can be edited to modify the properties of the command or to add new commands to the plugin.
