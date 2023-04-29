@@ -167,3 +167,72 @@ The `cases.yml` file is used to define the different cases that can be obtained 
   - `checkHasAlreadyRanks`: A boolean value indicating whether the plugin should check if the player has already obtained an item with the same name before.
   - `checkRanks`: A list of ranks that the player must have in order to obtain this item.
   - `consolationPrizeCommands`: A list of commands that will be executed if the player doesn't obtain this item.
+
+Here is an example configuration for `cases.yml`:
+
+```yaml
+vote:
+  visible: true
+  material: CHEST
+  headValue: 'none'
+  displayName: '&6Vote'
+  slot: 11
+  lore:
+   - '&7Du hast {case_amount} Truhe'
+    - '&6'
+    - '&aLinksklick &7zum Öffnen'
+    - '&cRechtsklick &7zum Anschauen'
+  caseItems:
+    '1':
+      material: DIAMOND_SWORD
+      headValue: none
+      displayName: '&bTest'
+      itemLore: []
+      commands: []
+      enchantments:
+       - sharpness:5
+      giveAsItem: true
+      amount: 1
+      glow: false
+      announce: false
+      chance: 70
+      checkHasAlreadyPermissions: false
+      checkPermissions: []
+      checkHasAlreadyRanks: false
+      checkRanks: []
+      consolationPrizeCommands: []
+    '2':
+      material: NETHERITE_SWORD
+      headValue: none
+      displayName: '&bOP'
+      itemLore: []
+      commands: []
+      enchantments: []
+      giveAsItem: true
+      amount: 1
+      glow: true
+      announce: true
+      chance: 1
+      checkHasAlreadyPermissions: false
+      checkPermissions: [ ]
+      checkHasAlreadyRanks: false
+      checkRanks: [ ]
+      consolationPrizeCommands: []
+    '3':
+      material: DIAMOND_SWORD
+      headValue: none
+      displayName: '&7Test'
+      itemLore: []
+      commands: []
+      enchantments: []
+      giveAsItem: true
+      amount: 1
+      glow: false
+      announce: false
+      chance: 2
+      checkHasAlreadyPermissions: false
+      checkPermissions: [ ]
+      checkHasAlreadyRanks: false
+      checkRanks: [ ]
+      consolationPrizeCommands: []
+```
