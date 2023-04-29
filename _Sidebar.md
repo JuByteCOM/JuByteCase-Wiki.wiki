@@ -25,4 +25,4 @@
 ### **API** 
 * [Installation](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/API#installation)
 * [Register](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/API#registering-jubytecaseapi-in-your-plugin)
-* [Usage](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/API#usage)
+* [Usage](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/API#usage-jubytecaseapi)
