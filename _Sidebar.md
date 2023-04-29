@@ -21,3 +21,5 @@
   * [Messages config](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Configuration#explanation-of-messagesyml)
   * [Commands config](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Configuration#explanation-of-commandsyml)
   * [Default config](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Configuration#explanation-of-configyml)
+
+### **API** 
