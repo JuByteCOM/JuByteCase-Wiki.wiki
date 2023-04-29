@@ -11,3 +11,4 @@
   * [Compatibility](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Installation#compatibility)
   * [Requirements](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Installation#requirements)
   * [Installation](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Installation#installation)
+* [Storage](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Storage)
