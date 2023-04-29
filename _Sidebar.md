@@ -8,3 +8,4 @@
 
 ### **Setup**
 * [Installation](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Installation)
+  * [Compatibility](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Installation#compatibility)
