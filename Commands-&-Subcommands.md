@@ -2,7 +2,7 @@ Sure, here is the updated Markdown:
 
 | Command | Description | Permission | Required arguments | Optional arguments |
 |---------|-------------|------------|--------------------|--------------------|
-| /case | Shows information about all subcommands | case.use | - | - |
+| [/case](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Commands-&-Subcommands#case) | Shows information about all subcommands | case.use | - | - |
 | /case setcaseblock | Sets the case block at your player position, the chest faces the direction you are looking | case.setblock | - | - |
 | /case reload | Reloads all configs and database | case.reload | - | - |
 | /case add | Adds a certain number of cases to a player | case.addcase | `<player>`, `<case>`, `<amount>` | - |
