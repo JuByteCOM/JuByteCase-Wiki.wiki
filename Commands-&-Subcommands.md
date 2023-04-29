@@ -11,7 +11,6 @@ Sure, here is the updated Markdown:
 | /case get | Checks the amount of a certain case for a player | case.getcase | `<player>`, `<case>` | - |
 
 
-
 ### `/case`
 
 Displays information about all subcommands.
