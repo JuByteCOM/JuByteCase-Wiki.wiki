@@ -10,8 +10,6 @@ Sure, here is the updated Markdown:
 | /case set | Sets a certain number of cases for a player | case.setcase | `<player>`, `<case>`, `<amount>` | - |
 | /case get | Checks the amount of a certain case for a player | case.getcase | `<player>`, `<case>` | - |
 
-Sure, here is the English version:
-
 ### /case
 
 Displays information about all subcommands.
