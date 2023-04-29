@@ -14,3 +14,4 @@
     * [`/case get`](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Commands-&-Subcommands#case-get-player-case)
 
 ### **Setup**
+* [Installation](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Installation)
