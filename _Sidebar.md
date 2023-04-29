@@ -9,3 +9,5 @@
 ### **Setup**
 * [Installation](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Installation)
   * [Compatibility](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Installation#compatibility)
+  * [Requirements](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Installation#requirements)
+  * [Installation instructions](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Installation#installation-instructions)
