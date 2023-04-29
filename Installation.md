@@ -10,5 +10,5 @@ To use JuByteCasw, the following requirements must be met:
 
 - Minecraft server version 1.13 or higher
 - MySQL (verion 8.0 or higher) or MariaDB (verion 10.0 or higher) database for data storage (optional - H2Portable database can also be used)
-- Vault(https://www.spigotmc.org/resources/vault.34315/) plugin for economy support (optional)
-- PlaceholderAPI(https://www.spigotmc.org/resources/placeholderapi.6245/) plugin for placeholders support (optional)
+- [Vault](https://www.spigotmc.org/resources/vault.34315/) plugin for economy support (optional)
+- [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) plugin for placeholders support (optional)
