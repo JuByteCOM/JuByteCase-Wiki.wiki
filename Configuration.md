@@ -18,7 +18,7 @@ To integrate the `inventory.yml` file into the plugin, simply add the sections a
 
 Here is an example configuration for `inventory.yml`:
 
-```
+```yaml
 ChooseCase:
   Title: '&6CaseOpening'
   Size: 45
