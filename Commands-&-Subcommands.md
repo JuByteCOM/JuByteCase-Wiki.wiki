@@ -1,3 +1,7 @@
+**Note:**
+- Required arguments are marked with angle brackets - e.g. `<required>`.
+- Optional arguments are marked with square brackets - e.g. `[optional]`.
+
 | Command | Description | Permission | Required arguments | Optional arguments |
 |---------|-------------|------------|--------------------|--------------------|
 | [/case](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Commands-&-Subcommands#case) | Shows information about all subcommands | case.use | - | - |
@@ -74,7 +78,3 @@ Checks the number of a specific case that a player has.
 - `<case>`: The name of the case to check.
 
 **Permission:** `case.getcase`
-
-**Note:**
-- Required arguments are marked with angle brackets - e.g. `<required>`.
-- Optional arguments are marked with square brackets - e.g. `[optional]`.
