@@ -1,5 +1,3 @@
-Sure, here is the updated Markdown:
-
 | Command | Description | Permission | Required arguments | Optional arguments |
 |---------|-------------|------------|--------------------|--------------------|
 | [/case](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Commands-&-Subcommands#case) | Shows information about all subcommands | case.use | - | - |
