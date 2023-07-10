@@ -8,9 +8,10 @@ Add the following repository and dependency to your `pom.xml` file:
 
 ```xml
 <repositories>
-    <repository>
-        <id>jubyte-repo</id>
-        <url>https://maven.jubyte.de/releases</url>
+     <repository>
+      <id>jubyte</id>
+      <name>JuByte</name>
+      <url>https://repo.jubyte.com/repository/jubyte/</url>
     </repository>
 </repositories>
 
