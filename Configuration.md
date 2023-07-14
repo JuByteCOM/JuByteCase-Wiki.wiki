@@ -247,6 +247,16 @@ vote:
 `messages.yml` is a YAML file commonly used in Minecraft plugins to store messages and other language-specific text used by the plugin. Here is a brief explanation of the messages contained in the file:
 
 ```yaml
+Prefix: '&8[&6CaseOpening&8]'
+NoPerms: '{prefix} &cDazu hast du keine Rechte.'
+IsntPlayer: '{prefix} &cNur Spieler können diesen Befehl ausführen.'
+ReportBug: '{prefix} &4Achtung! &7Du hast einen &cFehler &7entdeckt. Bitte melde dich bei einem &bTeammitglied&7.'
+NotEnoughCases: '{prefix} &7Du hast &cnicht &7genügend {caseDisplayName} &7Truhen.'
+FullInventory: '{prefix} &7Dein Inventar ist &cvoll&7, weshalb du keine Kisten öffnen kannst.'
+Announce: '{prefix} &7Der Spieler &e{player} &7hat {winItem} aus der {caseDisplayName} &7Truhe &agewonnen&7.'
+Win: '{prefix} &7Du hast {winItem} &7aus der {caseDisplayName} &7Truhe &agewonnen&7.'
+ConsolationPrizeMessage: '{prefix} Da du diesen Gewinn bereits hast, erhältst du eine Entschädigung.'
+MobileCasePermission: 'case.mobile'
 Command:
   Case:
     Permission: case.use
@@ -260,41 +270,41 @@ Command:
         &e/case set
         &e/case get
       &f==========={prefix}&f===========
-    DestroyCaseBlock: '{prefix} &7You have &cdestroyed &7the &eCaseBlock&7.'
+    DestroyCaseBlock: '{prefix} &7Du hast den &eCaseBlock &czerstört&7.'
     SetCaseBlock:
       Permission: case.setblock
-      AlreadyExists: '{prefix} &cThere is already a &eCaseBlock &chere&7!'
-      Success: '{prefix} &aYou have &aset &7the &eCaseBlock&7.'
+      AlreadyExists: '{prefix} &cHier steht bereits ein &eCaseBlock&c!'
+      Success: '{prefix} &aDu hast den &eCaseBlock &agesetzt.'
     Reload:
       Permission: case.reload
-      Success: '{prefix} &7You have &asuccessfully &7reloaded the &eConfig&7.'
+      Success: '{prefix} &7Du hast die &eConfig &aerfolgreich &7neugeladen.'
     Add:
       Permission: case.addcase
-      Usage: '{prefix} &cUsage: &e/case add <Player> <Case> <Amount>'
-      PlayerNotFound: '{prefix} &7The player &e{player} &7could not be &cfound&7.'
-      CaseNotFound: '{prefix} &7The &eCase &7does &cnot exist&7.'
-      IsntANumber: '{prefix} &e{amount} &7is &cnot &7a &cnumber&7.'
-      Success: '{prefix} &7You have &agiven &b{amount} {caseDisplayName} &7to &e{player}&7.'
+      Usage: '{prefix} &cNutze: &e/case add <Spieler> <Case> <Anzahl>'
+      PlayerNotFound: '{prefix} &7Der Spieler &e{player} &7konnte &cnicht &7gefunden werden.'
+      CaseNotFound: '{prefix} &7Die Case &e{case} &7existiert &cnicht&7.'
+      IsntANumber: '{prefix} &e{amount} &7ist &ckeine &7Nummer.'
+      Success: '{prefix} &7Du hast &e{player} &b{amount} {caseDisplayName} &agegeben&7.'
     Remove:
       Permission: case.removecase
-      Usage: '{prefix} &cUsage: &e/case remove <Player> <Case> <Amount>'
-      PlayerNotFound: '{prefix} &7The player &e{player} &7could not be &cfound&7.'
-      CaseNotFound: '{prefix} &7The &eCase &7does &cnot exist&7.'
-      IsntANumber: '{prefix} &e{amount} &7is &cnot &7a &cnumber&7.'
-      Success: '{prefix} &7You have &cremoved &b{amount} {caseDisplayName} &7from &e{player}&7.'
+      Usage: '{prefix} &cNutze: &e/case remove <Spieler> <Case> <Anzahl>'
+      PlayerNotFound: '{prefix} &7Der Spieler &e{player} &7konnte &cnicht &7gefunden werden.'
+      CaseNotFound: '{prefix} &7Die Case &e{case} &7existiert &cnicht&7.'
+      IsntANumber: '{prefix} &e{amount} &7ist &ckeine &7Nummer.'
+      Success: '{prefix} &7Du hast &e{player} &b{amount} {caseDisplayName} &centnommen&7.'
     Set:
       Permission: case.setcase
-      Usage: '{prefix} &cUsage: &e/case set <Player> <Case> <Amount>'
-      PlayerNotFound: '{prefix} &7The player &e{player} &7could not be &cfound&7.'
-      CaseNotFound: '{prefix} &7The &eCase &7does &cnot exist&7.'
-      IsntANumber: '{prefix} &e{amount} &7is &cnot &7a &cnumber&7.'
-      Success: '{prefix} &7You have &aset &b{amount} {caseDisplayName} &7for &e{player}&7.'
+      Usage: '{prefix} &cNutze: &e/case set <Spieler> <Case> <Anzahl>'
+      PlayerNotFound: '{prefix} &7Der Spieler &e{player} &7konnte &cnicht &7gefunden werden.'
+      CaseNotFound: '{prefix} &7Die Case &e{case} &7existiert &cnicht&7.'
+      IsntANumber: '{prefix} &e{amount} &7ist &ckeine &7Nummer.'
+      Success: '{prefix} &7Du hast &e{player} &b{amount} {caseDisplayName} &agesetzt&7.'
     Get:
       Permission: case.getcase
-      Usage: '{prefix} &cUsage: &e/case get <Player> <Case>'
-      PlayerNotFound: '{prefix} &7The player &e{player} &7could not be &cfound&7.'
-      CaseNotFound: '{prefix} &7The &eCase &7does &cnot exist&7.'
-      PlayerCaseAmount: '{prefix} &7The player &e{player} &7has &b{amount} {caseDisplayName} &7cases.&7.'
+      Usage: '{prefix} &cNutze: &e/case set <Spieler> <Case>'
+      PlayerNotFound: '{prefix} &7Der Spieler &e{player} &7konnte &cnicht &7gefunden werden.'
+      CaseNotFound: '{prefix} &7Die Case &e{case} &7existiert &cnicht&7.'
+      PlayerCaseAmount: '{prefix} &7Der Spieler &e{player} &7hat &b{amount} {caseDisplayName} &7Truhen&7.'
 ```
 
 ## Explanation of commands.yml
