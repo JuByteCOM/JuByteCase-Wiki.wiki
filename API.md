@@ -18,7 +18,7 @@ Add the following repository and dependency to your `pom.xml` file:
 <dependencies>
     <dependency>
         <groupId>com.jubyte.caseopening</groupId>
-        <artifactId>JuByteCaseAPI</artifactId>
+        <artifactId>JuByteCaseApi</artifactId>
         <version>1.3.1-RELEASE</version>
     </dependency>
 </dependencies>
@@ -36,7 +36,7 @@ repositories {
 }
 
 dependencies {
-    implementation 'com.jubyte.caseopening:JuByteCaseAPI:1.3.1-RELEASE'
+    implementation 'com.jubyte.caseopening:JuByteCaseApi:1.3.1-RELEASE'
 }
 ```
 
