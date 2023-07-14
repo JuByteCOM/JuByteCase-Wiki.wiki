@@ -346,6 +346,9 @@ ChestSound2: UI_BUTTON_CLICK
 
 # The sound played when winning an item from a case
 WinSound: ENTITY_PLAYER_LEVELUP
+
+# A boolean that controls whether the case animation inventory stays open after the animation or not
+ForceCloseChestAfterWin: false
 ```
 
 - `CaseLog`: A boolean value indicating whether to log the cases given and taken in the console.
@@ -357,3 +360,4 @@ WinSound: ENTITY_PLAYER_LEVELUP
 - `ChestSound1`: The sound played when opening a case. In this case, it is set to `ENTITY_ENDER_DRAGON_FLAP`.
 - `ChestSound2`: The sound played when closing a case. In this case, it is set to `UI_BUTTON_CLICK`.
 - `WinSound`: The sound played when winning an item from a case. In this case, it is set to `ENTITY_PLAYER_LEVELUP`.
+- `ForceCloseChestAfterWin`: A boolean that controls whether the case animation inventory stays open after the animation or not. In this case, it is set to `false`.
