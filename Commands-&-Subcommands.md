@@ -11,6 +11,11 @@
 | [/case remove](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Commands-&-Subcommands#case-remove-player-case-amount) | Removes a certain number of cases from a player | case.removecase | `<player>`, `<case>`, `<amount>` | - |
 | [/case set](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Commands-&-Subcommands#case-set-player-case-amount) | Sets a certain number of cases for a player | case.setcase | `<player>`, `<case>`, `<amount>` | - |
 | [/case get](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Commands-&-Subcommands#case-get-player-case) | Checks the amount of a certain case for a player | case.getcase | `<player>`, `<case>` | - |
+| [/case log](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Commands-&-Subcommands#case-log) | Shows information about all /log subcommands | case.log| - | - |
+| [/case log](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Commands-&-Subcommands#case-log-player) | Get case log from a player | case.log | `<player>` | [page] |
+| [/case log](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Commands-&-Subcommands#case-log-player-case) | Get case log of case from a player | case.log| `<player>` `<case>` | [page] |
+| [/case log](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Commands-&-Subcommands#case-log-opened) | Get information about how many cases have already been opened | case.log| `total` | - |
+| [/case log](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Commands-&-Subcommands#case-log-opened-case) | Get information about how many cases of a case type have already been opened | case.log| `<case>` | - |
 
 ***
 
@@ -78,3 +83,52 @@ Checks the number of a specific case that a player has.
 - `<case>`: The name of the case to check.
 
 **Permission:** `case.getcase`
+
+## `/case log`
+
+Shows information about all /log subcommands
+
+**Permission:** `case.log`
+
+## `/case log <player> [page]`
+
+Get case log from a player
+
+**Required arguments:**
+- `<player>`: The name of the player to check the log for.
+
+**Optional arguments**
+- `[page]`: Enter a number of pages for the log.
+
+**Permission:** `case.log`
+
+## `/case log <player> <case> [page]`
+
+Get case log of case from a player
+
+**Required arguments:**
+- `<player>`: The name of the player to check the log for.
+- `<case>`: The name of the case to check.
+
+**Permission:** `case.log`#
+
+**Optional arguments**
+- `[page]`: Enter a number of pages for the log.
+
+## `/case log total`
+
+Get information about how many cases have already been opened
+
+**Required arguments:**
+- `total`: To get the total number of all open cases.
+
+**Permission:** `case.log`
+
+## `/case log <case>`
+
+Get information about how many cases of a case type have already been opened
+
+**Required arguments:**
+- `<case>`: The type of case to determine the total open cases.
+
+**Permission:** `case.log`
