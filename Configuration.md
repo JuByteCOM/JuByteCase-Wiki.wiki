@@ -354,8 +354,11 @@ CaseLog: true
 # The material of the cases
 CaseMaterial: CHEST
 
-# The opening speed of the case animation
-ChestSpeed: 0.4
+# The start duration of the first animation in seconds
+Delay: 0.025
+
+# Added to all subsequent animations after the first animation in seconds
+AddedDelay: 0.05
 
 # The duration of the case animation in seconds
 ChestGeneralTime: 10
@@ -381,7 +384,8 @@ ForceCloseChestAfterWin: false
 
 - `CaseLog`: A boolean value indicating whether to log the cases given and taken in the console.
 - `CaseMaterial`: The material of the cases. In this case, it is set to `CHEST`.
-- `ChestSpeed`: The opening speed of the case animation in seconds.
+- `Delay`: The start duration of the first animation in seconds
+- `AddedDelay`: Added to all subsequent animations after the first animation (seconds). For example: 1st animation -> 0.025, 2nd animation 0.075, 3rd -> animation 0.0125 and so on
 - `ChestGeneralTime`: The duration of the case animation in seconds.
 - `MaxItems`: The maximum number of items in a case.
 - `MinItems`: The minimum number of items in a case.
