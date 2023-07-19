@@ -305,6 +305,24 @@ Command:
       PlayerNotFound: '{prefix} &7Der Spieler &e{player} &7konnte &cnicht &7gefunden werden.'
       CaseNotFound: '{prefix} &7Die Case &e{case} &7existiert &cnicht&7.'
       PlayerCaseAmount: '{prefix} &7Der Spieler &e{player} &7hat &b{amount} {caseDisplayName} &7Truhen&7.'
+    Log:
+      Permission: case.getcase
+      Usage: |-
+        &f==========={prefix}&f===========
+          &e/case log <player>
+          &e/case log <player> <page>
+          &e/case log <player> <case>
+          &e/case log <player> <case> <page>
+          &e/case log opened <case>
+          &e/case log opened total
+        &f==========={prefix}&f===========
+      LogEntry: '  &7Case: &a{chest_name} &7Gewinn: &c{chest_award} &7Uhrzeit: &b{chest_time}'
+      Pagination: ' &f- &7Seite &a{current_page}&7/&c{total_page} &f- '
+      NextPage: '&eNächste Seite »'
+      PreviousPage: '&e« Vorherige Seite'
+      PlayerNotFound: '{prefix} &7Der Spieler &e{player} &7konnte &cnicht &7gefunden werden.'
+      TotalOpenedChest: '{prefix} &7Es wurden insgesamt &e{chest_amount} &7geöffnet.'
+      TotalOpenedChestByChestName: '{prefix} &7Es wurden insgesamt &a{chest_amount} {chest_name}&7Kisten geöffnet.'
 ```
 
 ## Explanation of commands.yml
