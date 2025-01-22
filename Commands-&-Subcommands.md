@@ -90,7 +90,7 @@ Shows information about all /log subcommands
 
 **Permission:** `case.log`
 
-## `/case log <player> [page]`
+## `/case log player <player> [page]`
 
 Get case log from a player
 
@@ -102,7 +102,7 @@ Get case log from a player
 
 **Permission:** `case.log`
 
-## `/case log <player> <case> [page]`
+## `/case log player <player> <case> [page]`
 
 Get case log of case from a player
 
@@ -115,7 +115,7 @@ Get case log of case from a player
 **Optional arguments**
 - `[page]`: Enter a number of pages for the log.
 
-## `/case log total`
+## `/case log opened total`
 
 Get information about how many cases have already been opened
 
@@ -124,7 +124,7 @@ Get information about how many cases have already been opened
 
 **Permission:** `case.log`
 
-## `/case log <case>`
+## `/case log opened <case>`
 
 Get information about how many cases of a case type have already been opened
 
