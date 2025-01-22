@@ -12,10 +12,10 @@
 | [/case set](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Commands-&-Subcommands#case-set-player-case-amount) | Sets a certain number of cases for a player | case.setcase | `<player>`, `<case>`, `<amount>` | - |
 | [/case get](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Commands-&-Subcommands#case-get-player-case) | Checks the amount of a certain case for a player | case.getcase | `<player>`, `<case>` | - |
 | [/case log](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Commands-&-Subcommands#case-log) | Shows information about all /log subcommands | case.log| - | - |
-| [/case log](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Commands-&-Subcommands#case-log-player-page) | Get case log from a player | case.log | `<player>` | [page] |
-| [/case log](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Commands-&-Subcommands#case-log-player-case-page) | Get case log of case from a player | case.log| `<player>` `<case>` | [page] |
-| [/case log](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Commands-&-Subcommands#case-log-total) | Get information about how many cases have already been opened | case.log| `total` | - |
-| [/case log](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Commands-&-Subcommands#case-log-case) | Get information about how many cases of a case type have already been opened | case.log| `<case>` | - |
+| [/case log player](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Commands-&-Subcommands#case-log-player-page) | Get case log from a player | case.log | `<player>` | [page] |
+| [/case log player](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Commands-&-Subcommands#case-log-player-case-page) | Get case log of case from a player | case.log| `<player>` `<case>` | [page] |
+| [/case log opened](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Commands-&-Subcommands#case-log-total) | Get information about how many cases have already been opened | case.log| `total` | - |
+| [/case log opened](https://github.com/JuByteCOM/JuByteCase-Wiki/wiki/Commands-&-Subcommands#case-log-case) | Get information about how many cases of a case type have already been opened | case.log| `<case>` | - |
 
 ***
 
