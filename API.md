@@ -11,7 +11,7 @@ Add the following repository and dependency to your `pom.xml` file:
      <repository>
       <id>jubyte</id>
       <name>JuByte</name>
-      <url>https://repo.jubyte.com/repository/jubyte/</url>
+      <url>https://repo.jubyte.com/artifactory/jubyte/</url>
     </repository>
 </repositories>
 
@@ -19,7 +19,7 @@ Add the following repository and dependency to your `pom.xml` file:
     <dependency>
         <groupId>com.jubyte.caseopening</groupId>
         <artifactId>JuByteCaseApi</artifactId>
-        <version>1.5.1-RELEASE</version>
+        <version>1.9.2-RELEASE</version>
     </dependency>
 </dependencies>
 ```
@@ -31,12 +31,12 @@ Add the following repository and dependency to your `build.gradle` file:
 ```gradle
 repositories {
     maven {
-        url 'https://repo.jubyte.com/repository/jubyte/'
+        url 'https://repo.jubyte.com/artifactory/jubyte/'
     }
 }
 
 dependencies {
-    implementation 'com.jubyte.caseopening:JuByteCaseApi:1.3.1-RELEASE'
+    implementation 'com.jubyte.caseopening:JuByteCaseApi:1.9.2-RELEASE'
 }
 ```
 
