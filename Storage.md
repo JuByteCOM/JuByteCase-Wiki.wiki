@@ -1,33 +1,41 @@
 # Storage Setup
 
-The JuByteCase plugin offers support for two different database systems:
+JuByteCase stores data in a database. Supported dialects:
 
-- **H2Portable** (built-in lightweight SQL database)
+- **H2Portable** (default, file-based)
 - **MySQL/MariaDB**
 
-The choice of the database system is yours to make. Here are the instructions for setting up each of the supported databases.
+All settings are located in `database.yml`.
 
-## H2Portable
+---
 
-If you choose to use H2Portable, you don't need to set up a separate database server. Here's how to configure the plugin:
+## database.yml (current)
 
-1. Open the `database.yml` file located in the plugin directory.
-2. Set the `dialectName` to `'H2Portable'`.
-3. Set the `DatabaseName` to the desired name for your database (e.g. `'JuByteCase'`).
-4. Save the file.
+```yaml
+Database:
+  dialectName: 'H2Portable'   # H2Portable | MySQL | MariaDB (depends on driver)
+  Host: 'localhost'
+  Port: 3306
+  User: 'root'
+  Password: 'Test'
+  useSSL: false
+  databaseName: 'CaseOpening'
+```
 
-Your JuByteCase plugin is now configured to use H2Portable database.
+### H2Portable
+- Keep `dialectName: 'H2Portable'`
+- No external database server needed
+- Data is stored in `plugins/CaseOpening/datafolder/`
 
-## MySQL/MariaDB
+### MySQL / MariaDB
+- Set `dialectName` to a supported SQL dialect (usually `MySQL`)
+- Set host, port, user, password, and databaseName
+- Optional: set `useSSL: true` if your server requires SSL/TLS
 
-If you choose to use MySQL or MariaDB, you will need to set up a separate database server. Here's how to configure the plugin:
+---
 
-1. Create a new database and user in your MySQL/MariaDB server.
-2. Grant the user the necessary privileges to access the database.
-3. Open the `database.yml` file located in the plugin directory.
-4. Set the `dialectName` to `'MySQL'`.
-5. Set the `DatabaseName` to the name of the database you created in step 1.
-6. Set the `Host`, `Port`, `User`, and `Password` to the corresponding values for your database.
-7. Save the file.
+## What is stored?
 
-Your JuByteCase plugin is now configured to use MySQL/MariaDB database.
+- **player_case**: UUID, case name, amount
+- **case_location**: all CaseBlocks placed in the world
+- **case_log** (optional): win history (only if `CaseLog: true` in `config.yml`)

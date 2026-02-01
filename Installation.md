@@ -1,25 +1,27 @@
 ## Compatibility
 
-JuByteCase Plugin is compatible with Minecraft versions 1.13 and higher. The plugin also supports MySQL/MariaDB and H2Portable databases, as well as Vault and PlaceholderAPI for easy integration with other plugins. Please note that some features of the plugin may not work properly with outdated versions of Minecraft or incompatible database systems. We recommend using the latest version of Minecraft and supported database systems for the best experience with JuByteCase Plugin.
+JuByteCase is compatible with **Minecraft 1.13+** (Paper / Purpur recommended).
 
 ## Requirements
 
-To use JuByteCasw, the following requirements must be met:
+- Minecraft server version **1.13+**
+- **Java 17+** (recommended for modern server builds)
+- Database (optional)
+  - H2Portable (built-in, default)
+  - MySQL/MariaDB
 
-- Minecraft server version 1.13 or higher
-- MySQL (verion 8.0 or higher) or MariaDB (verion 10.0 or higher) database for data storage (optional - H2Portable database can also be used)
-- [Vault](https://www.spigotmc.org/resources/vault.34315/) plugin for economy support (optional)
-- [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) plugin for placeholders support (optional)
+> **Vault / Economy:** The plugin can hook into Vault if present, but Vault is optional.
 
 ## Installation
 
-1. Download the latest version of the plugin from the [SpigotMc](https://www.spigotmc.org/resources/jubytecase-1-13-x-1-19-x.104838/).
-2. Place the downloaded `.jar` file into the `plugins` directory of your server.
-3. Start the server and wait for the plugin to generate the necessary configuration files in the `plugins/CaseOpening` directory.
-4. Edit the configuration files to your liking, especially the `config.yml` file where you can customize the plugin settings and add your custom cases and enchantments.
-5. If you're using MySQL/MariaDB, configure the database settings in the `plugins/CaseOpening/mysql.yml` file.
-6. Reload the plugin using the `/case reload` command or by restarting the server.
+1. Download the latest plugin `.jar`
+2. Place it into your server `plugins/` folder
+3. Start the server once (configs will be generated in `plugins/CaseOpening/`)
+4. Configure (optional):
+   - `database.yml` (if you want MySQL/MariaDB)
+   - `config.yml` (timing, sounds, rarities, particles)
+   - `cases.yml` (cases & items) or use the in‑game editor
+5. Reload/restart
+   - `/case reload`
 
-Congratulations! The plugin is now installed and ready to use on your server.
-
-Note: Make sure to use a compatible Minecraft version and check for any dependencies or conflicts with other plugins you may have installed.
+That’s it — the plugin is ready.

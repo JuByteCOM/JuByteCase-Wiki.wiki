@@ -1,22 +1,22 @@
 ## Introduction
 
-JuByteCase is a versatile and customizable plugin that adds CaseOpening functionality to your Minecraft server. With JuByteCase, you can configure every aspect of your cases, add custom enchantments, and even integrate with other plugins using our API. 
+**JuByteCase (CaseOpening)** is a flexible CaseOpening plugin for Minecraft servers.  
+Players can open **cases** (loot crates) and receive random rewards such as items, commands, effects, and more.
 
-The plugin supports an unlimited number of cases, so you can create as many as you like and tailor them to suit your server's needs. In addition, JuByteCase supports custom enchantments, so you can add unique effects to your cases and give players even more reasons to open them.
+JuByteCase is built to be **fast**, **server-friendly**, and **customizable**. Besides classic YAML configuration, the plugin now also includes an **in‑game editor** for cases and rarities.
 
-JuByteCase is compatible with Minecraft 1.13 and later versions, and supports both MySQL/MariaDB and H2Portable databases. It also integrates with Vault and PlaceholderAPI, so you can use your favorite economy and chat plugins seamlessly.
+## Key Features (current)
 
-Whether you're running a small server or a large network, JuByteCase is the perfect addition to your server. With its powerful features and easy-to-use interface, you can create custom cases and give your players a unique and exciting experience they won't forget.
-
-## Features
-
-- Customizable CaseOpening plugin
-- API Integration for easy usage
-- Add unlimited number of custom cases
-- Custom Enchantment Support
-- Supports Minecraft versions 1.13+
-- MySQL/MariaDB and H2Portable Support
-- Vault and PlaceholderAPI Support
+- Unlimited number of cases
+- Case menu, preview menu, and “My Cases” menu (hidden cases)
+- Animated case opening with configurable sounds & timing
+- Rewards as items **and/or** commands
+- Enchantments, **potion effects**, glow, announce, fireworks
+- **DrawCount**: limit how often an item can be drawn globally
+- Optional **rarity system** (rarities.yml) with automatic chance mapping + preview lore
+- Optional **case particles** around CaseBlocks
+- Database storage (H2Portable or MySQL/MariaDB) for player case amounts, case locations, and logs
+- API module for other plugins (CasePlayerAPI / CaseLogAPI)
 
 ## Support
 
